@@ -211,7 +211,6 @@ microcontroller with micropython flashed connected to the computer.
 ```bash
 $ mise tasks
 Name        Description                                                    
-clear_mcu   Deletes all files and folder on the connected MCU recursively. 
 deploy_all  Deploy boot.py, main.py and libs to the MCU                    
 deploy_lib  deploy the library to the device                               
 format      Format the code                                                
