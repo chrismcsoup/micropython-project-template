@@ -11,6 +11,7 @@ dev = [
     "ruff>=0.11.0",
     "micropython-unix-stubs==1.24.1.post2",
     "mpremote>=1.24.1",
+    "esptool>=4.8.1",
 ]
 
 
